@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.turbo/
+*.tsbuildinfo
+
+# Env + secrets
+.env
+.env.local
+.env.*.local
+.env.production
+*.pem
+*.key
+*.p12
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Test + coverage
+coverage/
+.nyc_output/
+.pytest_cache/
+htmlcov/
+
+# Local Claude / Codex / agent overrides
+.claude/settings.local.json
+.codex/settings.local.json
+CLAUDE.local.md
+AGENTS.local.md
+
+# Temp + scratch
+tmp/
+tmp-*/
+*.tmp
+.scratch/
